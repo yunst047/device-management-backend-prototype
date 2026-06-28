@@ -1,0 +1,8 @@
+.git
+.gitignore
+.env
+bin/
+tmp/
+*.exe
+*.out
+README.md
