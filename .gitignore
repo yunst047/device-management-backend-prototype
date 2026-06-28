@@ -5,3 +5,7 @@ tmp/
 *.out
 .DS_Store
 vendor/
+
+# Local-only compose overrides (e.g. host port remaps)
+docker-compose.override.yml
+.env
